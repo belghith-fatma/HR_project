@@ -1,0 +1,10 @@
+import React from 'react';
+
+export default function Header({ titre, sousTitre }) {
+  return (
+    <header className="header">
+      <h1>{titre}</h1>
+      <p>{sousTitre}</p>
+    </header>
+  );
+}
